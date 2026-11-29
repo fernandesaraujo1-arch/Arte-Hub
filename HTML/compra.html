@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Realizar compra</title>
+    <link rel="stylesheet" href="../css/estilo-cores.css">
+    <link rel="stylesheet" href="../css/css compra/estilo-compra.css">
+</head>
+<body>
+    <div class="container">
+        <div class="img-placeholder"></div>
+        <div class="venda">
+            <div id="info">
+                <h1><strong>R$XX,XX</strong></h1>
+                <h2>Nome da Obra</h2>
+            </div>
+            <p>Descrição da obra...</p>
+            <div class="botões">
+                <button id="compra">Comprar</button>
+                <button id="volta">Voltar</button>
+            </div>
+        </div>
+    </div>
+    <div class="pagamento-produto">
+        <form action="/pagamento" method="post">
+            <label for="endereço">Endereço de entrega</label><br>
+            <input type="text" id="endereço" name="endereço">
+            <label for="pagamento">Método de pagamento</label><br>
+            <select name="metodos" id="metodos">
+                <option value="selecione">Selecione seu método</option>
+                <option value="pix">Pix</option>
+                <option value="credito">Cartão de crédito</option>
+                <option value="debito">Cartão de débito</option>
+            </select>
+            <label for="cupom">Cupom de desconto</label>
+            <select name="cupom" id="cupom">
+                <option value="nenhum">Você não tem nenhum cupom</option>
+            </select>
+            <button id="pedido"><strong>Fazer pedido</strong></button>
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,48 @@
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+input {
+    border: none;
+    font-size: 1rem;
+    font-family: serif;
+    color: var(--cor-texto-secundário);
+    background-color: var(--cor-secundario);
+    padding: 1rem;
+    border-radius: 20px;
+}
+.label {
+    font-family: serif;
+    font-size: 20px;
+}
+#formulários {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+#comissão {
+    padding: 0px 18px 280px 18px;
+    height: 20rem;
+    text-align: justify;
+}
+#deslogar {
+    display: flex;
+    flex-direction: row-reverse;
+    text-decoration: underline;
+    color: var(--cor-texto-secundario);
+}
+#upload {
+    padding: 5rem;
+    border: dotted var(--cor-traçejado);
+}
+#upload:hover {
+    cursor: pointer;
+}
+#opções {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    color: var(--cor-texto-secundario);
+    font-family: serif;
+}
