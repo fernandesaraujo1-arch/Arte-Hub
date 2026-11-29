@@ -21,12 +21,58 @@ p {
     border-radius: 20px;
     border: 3px solid var(--cor-detalhes);
 }
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+select {
+    border: 3px solid var(--cor-detalhes);
+    font-size: 1rem;
+    font-family: serif;
+    color: var(--cor-texto-secundário);
+    background-color: var(--cor-primario);
+    padding: 1rem;
+    border-radius: 20px;
+}
+option {
+    color: var(--cor-texto-secundario);
+}
+input {
+    border: 3px solid var(--cor-detalhes);
+    font-size: 1rem;
+    font-family: serif;
+    color: var(--cor-texto-secundário);
+    background-color: var(--cor-primario);
+    padding: 1rem;
+    border-radius: 20px;
+    color: var(--cor-texto-secundario);
+}
+label {
+    font-family: serif;
+    font-size: 1.5rem;
+    color: var(--cor-texto-primario);
+}
 .container {
     display: flex;
     flex-direction: row;
     justify-content: space-evenly;
+    align-items: center;
     font-family: serif;
-    padding: 20px;
+    border-radius: 50px;
+    padding: 10px;
+    width: 80rem;
+    height: 40rem;
+    box-shadow: 0 0 5px 5px var(--cor-sombra);
+}
+.pagamento-produto {
+    display: flex;
+    justify-content: center;
+    border-radius: 50px;
+    padding: 3rem;
+    width: 40rem;
+    height: 40rem;
+    box-shadow: 0 0 5px 5px var(--cor-sombra);
 }
 .venda {
     display: flex;
@@ -46,6 +92,10 @@ p {
     border-radius: 10px;
     margin-bottom: 8px;
 }
+#pedido {
+    background-color: var(--cor-destaque-principal);
+    gap: 5rem;
+}
 #info {
     display: flex;
     flex-direction: column-reverse;
@@ -55,5 +105,5 @@ p {
     background-color: var(--cor-destaque-principal);
 }
 #volta {
-        background-color: var(--cor-destaque-secundario);
+    background-color: var(--cor-destaque-secundario);
 }
