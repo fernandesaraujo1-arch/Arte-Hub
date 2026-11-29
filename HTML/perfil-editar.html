@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="../css/css página perfil/estilo-perfil.css">
     <link rel="stylesheet" href="../css/estilo-cores.css">
     <link rel="stylesheet" href="../css/estilo-geral.css">
+    <link rel="stylesheet" href="../css/css página perfil/estilo-editar.css">
 </head>
 <body>
     <div class="container-geral">
@@ -45,31 +46,37 @@
             <p>Biografia do usuário</p>
             </div>
             <hr>
-            <div>
+            <div id="formulários">
             <form action="/editar-nome" method="get">
-                <label for="Nome-usuário">Nome de Usuário</label><br>
+                <label for="Nome-usuário" class="label"><strong>Nome de Usuário</strong></label><br>
                 <input type="text" id="usuário" name="usuário" placeholder="Digite um nome de usuário...">
             </form>
             <form action="/editar-biografia" method="get">
-                <label for="biografia">Biografia</label><br>
+                <label for="biografia" class="label"><strong>Biografia</strong></label><br>
                 <input type="text" name="biografia" id="biografia" placeholder="Digite sua biografia...">
             </form>
             <form action="/tópicos-maduros" method="get">
-                <label for="escolha">Sua arte envolve tópicos maduros?</label><br>
-                <input type="radio" id="sim" name="grupo" value="sim">
-                <label for="sim">Sim, minha arte envolve tópicos maduros e, portanto, deve ser direcionada apenas para o público acima de 18 anos ou que não se sente desconfortável com esse tipo de conteúdo</label><br>
-                <input type="radio" id="não" name="grupo" value="não">
-                <label for="não">Não, minha arte não envolve tópicos maduros</label><br>
+                <label for="escolha" class="label"><strong>Sua arte envolve tópicos maduros?</strong></label><br>
+                <div id="opções">
+                    <div class="opções">
+                        <input type="radio" id="sim" name="grupo" value="sim">
+                        <label for="sim">Sim, minha arte envolve tópicos maduros e, portanto, deve ser direcionada apenas para o público acima de 18 anos ou que não se sente desconfortável com esse tipo de conteúdo</label><br>
+                    </div>
+                    <div class="opções">
+                        <input type="radio" id="não" name="grupo" value="não">
+                        <label for="não">Não, minha arte não envolve tópicos maduros</label><br>
+                    </div>
+                </div>
             </form>
             <form action="/Editar-dados-comisão" method="get">
-                <label for="Dados-comissão">Dados de Comissão</label><br>
+                <label for="Dados-comissão" class="label"><strong>Dados de Comissão</strong></label><br>
                 <input type="text" name="dados-comissão" id="comissão" placeholder="Digite seus dados de comissão...">
             </form>
             <form action="/upload-arte">
-                <input type="file" name="upload" placeholder="Faça upload de sua(s) arte(s) como base...">
+                <input type="file" name="upload" id="upload" placeholder="Faça upload de sua(s) arte(s) como base...">
             </form>
+            <a href="../HTML/index.html" id="deslogar"><strong>Deslogar da conta</strong></a>
             </div>
-            <a href="../HTML/index.html">Deslogar da conta</a>
         </main>
     </div>
 </body>

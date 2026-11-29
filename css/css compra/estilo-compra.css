@@ -1,0 +1,59 @@
+button {
+    color: var(--cor-texto-principal);
+    padding: 10px 10rem;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 23px;
+    font-family: serif;
+}
+h1 {
+    color: var(--cor-texto-principal);
+}
+h2 {
+    color: var(--cor-texto-secundario);
+}
+p {
+    padding: 20px;
+    width: 25rem;
+    height: 10rem;
+    color: var(--cor-texto-secundario);
+    border-radius: 20px;
+    border: 3px solid var(--cor-detalhes);
+}
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    font-family: serif;
+    padding: 20px;
+}
+.venda {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+.botões {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.img-placeholder {
+    width: 35rem;
+    height: 30rem;
+    background-color: var(--cor-secundario);
+    border-radius: 10px;
+    margin-bottom: 8px;
+}
+#info {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: space-around;
+}
+#compra {
+    background-color: var(--cor-destaque-principal);
+}
+#volta {
+        background-color: var(--cor-destaque-secundario);
+}
