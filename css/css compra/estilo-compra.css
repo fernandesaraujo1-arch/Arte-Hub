@@ -1,6 +1,6 @@
 button {
     color: var(--cor-texto-principal);
-    padding: 10px 10rem;
+    padding: 20px 10rem;
     border: none;
     border-radius: 20px;
     cursor: pointer;
@@ -84,6 +84,7 @@ label {
     display: flex;
     flex-direction: column;
     gap: 10px;
+    margin-top: 150px;
 }
 .img-placeholder {
     width: 35rem;
@@ -95,6 +96,7 @@ label {
 #pedido {
     background-color: var(--cor-destaque-principal);
     gap: 5rem;
+    padding: 10px 10rem;
 }
 #info {
     display: flex;
