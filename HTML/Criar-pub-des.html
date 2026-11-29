@@ -7,16 +7,49 @@
     <title>Publicar-Desenho</title>
 </head>
 <body>
-    
+        <div class="container-geral">
+        <aside class="sidebar">
+            <div class="logo">
+                logo
+            </div>
+            <nav class="menu-navegaçao">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li> <a href="Descobrir.html">Descobrir</a> </li>
+                    <li> <a href="Criar-pub-des.html">Criar</a> </li>
+                    <li> <a href="Notificacoes.html">Notificações</a> </li>
+                    <li> <a href="Mensagens.html">Mensagens</a></li>
+                </ul>
+            </nav>
+        </aside>
+        <main>
+            <header>
+                <form action="/sem destino" method="post">
 
+	                <label for="titulo"> Título </label>
+	                <input type="text" id="titulo" name="titulo-do-produto"  placeholder="Digite seu título:"><br>
+	
+	                <label for="legenda">Legenda</label>
+	                <input type="text" id="legenda" name="legenda-do-produto" placeholder="Digite uma descrição para seu produto">
 
+	                <label for="upload">Upload</label>
+	                <input type="file" id="upload" name="upload-do-produto">
 
+	                <label for="categorias">Categorias</label>
+	                <input type="text" id="categorias" name="categorias-do-produto" placeholder="Digite a categoria do produto.">
 
+	                <label for="preco">Preço</label>
+	                <input type="number" id="preco" name="preco-do-produto"placeholder="Digite o preço do produto.">
 
+	                <label for="info">Informações</label>
+	                <input type="text" id="info" name="info-do-produto"placeholder="Digite informações do produto.">
 
+	                <label for="tags">Tags</label>
+	                <input type="text" id="tags" name="tags-do-produto">
 
-
-
-
+	                <button type="submit">Postar</button>
+                </form>
+            </header>        
+        </main>        
 </body>
 </html>

@@ -24,47 +24,31 @@
         </aside>
         <main>
             <header>
-                <h1>Poste o Seu Produto!</h1>
-    
-                <div class="area-d-pequena">
-                <p>* Título:</p>
-                <input type="text"> placeholder="Digite seu título..."
-    
-                </div>
-    
-                <div class="area-d-grande">
-                <p>Legenda:</p>
-                <textarea placeholder="Digite uma descriçãopara sua arte...(opcional)"></textarea>
-                </div>
+                <form action="/sem destino" method="post">
 
-                <div class="upload">
-                <p>Aperte e faça o upload da sua arte...</p>
-                <!--falta fazer a linha que o upload funcione-->
-                </div>
-    
-                <div class="area-d-pequena">
-                <p>Categoria:</p>
-                <input type="text" placeholder="Digite a categoria da arte...">
-                </div>
+	                <label for="titulo"> Título </label>
+	                <input type="text" id="titulo" name="titulo-do-produto"  placeholder="Digite seu título:"><br>
+	
+	                <label for="legenda">Legenda</label>
+	                <input type="text" id="legenda" name="legenda-do-produto" placeholder="Digite uma descrição para seu produto">
 
-                <div class="area-d-pequena">
-                <p>Preço:</p>
-                <input type="number" placeholder="Digite o preço do Produto...">
-                </div>
+	                <label for="upload">Upload</label>
+	                <input type="file" id="upload" name="upload-do-produto" 
 
-                <div class="area-d-pequena">
-                <p>Informações:</p>
-                <input type="text" placeholder="Digiteinformações da arte...">
-                </div>
+	                <label for="categorias">Categorias</label>
+	                <input type="text" id="categorias" name="categorias-do-produto"> placeholder="Digite a categoria do produto.">
 
-                <div class="area-d-pequena">
-                <p>Tags:</p>
-                <input type="text" placeholder="Adicione Tags...">
-                </div>
-    
-                <div class="area-botao">
-                <button type="submit" class="btn-postar">Postar</button>
-                </div>
+	                <label for="preco">Preço</label>
+	                <input type="number" id="preco" name="preco-do-produto"placeholder="Digite o preço do produto.">
+
+	                <label for="info">Informações</label>
+	                <input type="text" id="info" name="info-do-produto"placeholder="Digite informações do produto.">
+
+	                <label for="tags">Tags</label>
+	                <input type="text" id="tags" name="tags-do-produto">
+
+	                <button type="submit">Postar</button>
+                </form>
             </header>
         </main>
    
