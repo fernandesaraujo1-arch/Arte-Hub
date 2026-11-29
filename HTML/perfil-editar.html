@@ -50,8 +50,10 @@
             <form action="/editar-perfil" method="get">
                 <label for="Nome-usuário" class="label"><strong>Nome de Usuário</strong></label><br>
                 <input type="text" id="usuário" name="usuário" placeholder="Digite um nome de usuário...">
+
                 <label for="biografia" class="label"><strong>Biografia</strong></label><br>
                 <input type="text" name="biografia" id="biografia" placeholder="Digite sua biografia...">
+
                 <label for="escolha" class="label"><strong>Sua arte envolve tópicos maduros?</strong></label><br>
                 <div id="opções">
                     <div class="opções">
@@ -63,8 +65,9 @@
                         <label for="não">Não, minha arte não envolve tópicos maduros</label><br>
                     </div>
                 </div>
+                
                 <label for="Dados-comissão" class="label"><strong>Dados de Comissão</strong></label><br>
-                <input type="text" name="dados-comissão" id="comissão" placeholder="Digite seus dados de comissão...">
+                <textarea id="comissão" name="mensagem" rows="3" placeholder="Digite seus dados de comissão..."></textarea><br>
                 <input type="file" name="upload" id="upload" placeholder="Faça upload de sua(s) arte(s) como base...">
             </form>
             <a href="../HTML/index.html" id="deslogar"><strong>Deslogar da conta</strong></a>
