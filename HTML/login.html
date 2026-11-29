@@ -38,5 +38,19 @@
             Novo no ArteHub? <a href="signup.html">Cadastre-se</a>
         </p>
     </div>
+    <script>
+        function togglePasswordVisibility(input, button) {
+            const input = document.getElementById(inputId);
+            const eyeSlash = button.querySelector('.eye-slash');
+
+            if (input.type === 'password') {
+                input.type = 'text';
+                eyeSlash.style.display = 'none';
+            } else {
+                input.type = 'password';
+                eyeSlash.style.display = 'block'
+            }
+        }
+    </script>
 </body>
 </html>
