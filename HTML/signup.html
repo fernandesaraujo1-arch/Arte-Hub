@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/css página signup/style.css">
+</head>
+<body>
+    <div class="card-container">
+        <h1 class="title">Bem vindo ao ArteHub!</h1>
+
+        <form id="signup-form">
+            <div class="form-group">
+                <input type="email" class="form-input" placeholder="Digite seu email..." required>
+            </div>
+
+            <div class="form-group">
+                <div class="password-wrapper">
+                    <input type="password" id="password" class="form-input" placeholder="Crie uma senha..." required minlength="8">
+                    <button type="button" class="toggle-password" onlick="togglePasswordVisibility('password', this)" aria-label="Mostrar ou ocultar senha">
+                        <svg class="eye-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path class="eye-open" d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                            <circle class="eye-open" cx="12" cy="12" r="3"></circle>
+                            <line class="eye-slash" x1="1" y1="1" x2="23" y2="23"></line>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <input type="text" id="birthdate" class="form-input" placeholder="Digite sua data de nascimento... (dd/mm/aaaa)" required pattern="\d{2}/\d{2}/\d{4}">
+            </div>
+
+            <button type="submit" class="btn bnt-primary">Continuar</button>
+
+            <div class="divider">OU</div>
+
+            <button type="button" class="btn btn-google">Continuar com o Gloogle</button>
+        </form>
+
+        <p class="footer-text">
+            Já tem uma conta? <a href="login.html">Entrar</a>
+        </p>
+    </div>
+
+</body>
+</html>
