@@ -3,6 +3,9 @@ p {
     font-family: serif;
     color: var(--cor-texto-secundario);
 }
+a {
+    color: var(--cor-texto-secundario);
+}
 h1, h2{
     font-family: serif;
     color: var(--cor-texto-primario);

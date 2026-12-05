@@ -1,10 +1,15 @@
+body {
+    background-color: var(--cor-secundario);
+    display: flex;
+    justify-content: center;
+}
 button {
     color: var(--cor-texto-principal);
-    padding: 20px 10rem;
+    padding: 15px 10rem;
     border: none;
     border-radius: 20px;
     cursor: pointer;
-    font-size: 23px;
+    font-size: 20px;
     font-family: serif;
 }
 h1 {
@@ -19,7 +24,7 @@ p {
     height: 10rem;
     color: var(--cor-texto-secundario);
     border-radius: 20px;
-    border: 3px solid var(--cor-detalhes);
+    border: 2px solid var(--cor-detalhes);
 }
 form {
     display: flex;
@@ -27,7 +32,7 @@ form {
     gap: 5px;
 }
 select {
-    border: 3px solid var(--cor-detalhes);
+    border: 2px solid var(--cor-detalhes);
     font-size: 1rem;
     font-family: serif;
     color: var(--cor-texto-secundário);
@@ -39,7 +44,7 @@ option {
     color: var(--cor-texto-secundario);
 }
 input {
-    border: 3px solid var(--cor-detalhes);
+    border: 2px solid var(--cor-detalhes);
     font-size: 1rem;
     font-family: serif;
     color: var(--cor-texto-secundário);
@@ -53,38 +58,11 @@ label {
     font-size: 1.5rem;
     color: var(--cor-texto-primario);
 }
-.container {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-evenly;
-    align-items: center;
-    font-family: serif;
-    border-radius: 50px;
-    padding: 10px;
-    width: 80rem;
-    height: 40rem;
-    box-shadow: 0 0 5px 5px var(--cor-sombra);
-}
-.pagamento-produto {
-    display: flex;
-    justify-content: center;
-    border-radius: 50px;
-    padding: 3rem;
-    width: 40rem;
-    height: 40rem;
-    box-shadow: 0 0 5px 5px var(--cor-sombra);
-}
 .venda {
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 15px;
-}
-.botões {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    margin-top: 150px;
 }
 .img-placeholder {
     width: 35rem;
@@ -93,10 +71,53 @@ label {
     border-radius: 10px;
     margin-bottom: 8px;
 }
+.volta {
+    background-color: var(--cor-destaque-secundario);
+}
+#botões1 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 150px;
+}
+#botões2 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 130px;
+}
+#pagamento-produto {
+    background-color: var(--cor-principal);
+    display: none;
+    justify-content: center;
+    border-radius: 50px;
+    padding: 3rem;
+    width: 38rem;
+    height: 38rem;
+    box-shadow: 0 4px 20px var(--cor-sombra);
+}
+#pagamento-produto.vez {
+    display: flex;
+}
+#ver-obra {
+    background-color: var(--cor-principal);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    font-family: serif;
+    border-radius: 50px;
+    padding: 10px;
+    width: 78rem;
+    height: 37rem;
+    box-shadow: 0 4px 20px var(--cor-sombra);
+}
+#ver-obra.sai {
+    display: none;
+}
 #pedido {
     background-color: var(--cor-destaque-principal);
     gap: 5rem;
-    padding: 10px 10rem;
 }
 #info {
     display: flex;
@@ -105,7 +126,4 @@ label {
 }
 #compra {
     background-color: var(--cor-destaque-principal);
-}
-#volta {
-    background-color: var(--cor-destaque-secundario);
 }
