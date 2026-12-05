@@ -61,6 +61,11 @@
             if (email && password) {
                 alert('Login efetuado com sucesso! ('+ email + ')');
             }
+            const form = document.getElementById('login-form');
+
+            form.addEventListener('submit', function(event) {
+                window.location.href = "complementosregistro/nome.html";
+            });
         });
     </script>
 </body>

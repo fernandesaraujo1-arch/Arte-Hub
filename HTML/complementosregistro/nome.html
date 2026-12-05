@@ -13,11 +13,22 @@
             <p class="phrase">
                 As próximas perguntas nos ajudarão a encontrar as obras e artistas certos para você!
             </p>
-            <div class="form-group">
-                <input type="text" id="name" class="form-input" placeholder="Nome..." required> 
-            </div>
-            <button type="submit" class="btn btn-primary">Continuar</button>
+            <form id="name-form">
+                <div class="form-group">
+                    <input type="text" id="name" class="form-input" placeholder="Nome..." required> 
+                </div>
+                
+                <button type="submit" class="btn btn-primary">Continuar</button>
+            </form>
         </div>
     </div>
+
+    <script>
+        const form = document.getElementById('name-form');
+
+        form.addEventListener('submit', function(event) {
+            window.location.href = "complementosregistro/paisidioma.html";
+            });
+    </script>
 </body>
 </html>

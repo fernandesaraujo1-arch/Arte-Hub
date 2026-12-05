@@ -81,9 +81,11 @@
             if (senha !== confirmarSenha) {
                 event.preventDefault();
                 alert('As senhas não coincidem!');
+            } else {
+                event.preventDefault();
             }
-
-        })
+            window.location.href = "complementosregistro/nome.html";
+            });
     </script>    
 </body>
 </html>

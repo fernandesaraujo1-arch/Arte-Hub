@@ -13,12 +13,21 @@
             <p class="phrase">
                 As próximas perguntas nos ajudarão a encontrar as obras e artistas certos para você!
             </p>
-            <div class="form-group">
-                <input type="text" id="country" class="form-input" placeholder="País..." required> 
-                <input type="text" id="language" class="form-input2" placeholder="idioma..." required> 
-            </div>
-            <button type="submit" class="btn btn-primary">Continuar</button>
+            <form id="cl-form">
+                <div class="form-group">
+                    <input type="text" id="country" class="form-input" placeholder="País..." required> 
+                    <input type="text" id="language" class="form-input2" placeholder="idioma..." required> 
+                </div>
+                <button type="submit" class="btn btn-primary">Continuar</button>
+            </form>
         </div>
     </div>
+    <script>
+        const form = document.getElementById('cl-form');
+
+        form.addEventListener('submit', function(event) {
+            window.location.href = "complementosregistro/oquevcprocura.html";
+            });
+    </script>
 </body>
 </html>
