@@ -18,7 +18,7 @@
             <div class="form-group">
                 <div class="password-wrapper">
                     <input type="password" id="password" class="form-input" placeholder="Crie uma senha..." required minlength="8">
-                    <button type="button" class="toggle-password" onlick="togglePasswordVisibility('password', this)" aria-label="Mostrar ou ocultar senha">
+                    <button type="button" class="toggle-password" onclick="togglePasswordVisibility('password', this)" aria-label="Mostrar ou ocultar senha">
                         <svg class="eye-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                             <path class="eye-open" d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
                             <circle class="eye-open" cx="12" cy="12" r="3"></circle>
@@ -26,6 +26,21 @@
                         </svg>
                     </button>
                 </div>
+                <p class="labels">
+                    Use 8 ou mais letras, símbolos, números, etc
+                </p>
+
+                <div class="form-group">
+                    <div class="password-wrapper">
+                        <input type="password" id="confirm-password" class="form-input" placeholder="Confirme sua senha" required minlength="8">
+                        <button type="button" class="toggle-password" onclick="togglePasswordVisibility('confirm-password', this)" aria-label="Mostrar ou ocultar senha">
+                            <svg class="eye-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path class="eye-open" d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                                <circle class="eye-open" cx="12" cy="12" r="3"></circle>
+                                <line class="eye-slash" x1="1" y1="1" x2="23" y2="23"></line>
+                            </svg>
+                        </button>
+                    </div>
             </div>
 
             <div class="form-group">
@@ -56,6 +71,19 @@
                 eyeSlash.style.display = 'block';
                 }
         }
+        const form = document.getElementById('signup-form');
+
+        form.addEventListener('submit', function(event) {
+
+            const senha = document.getElementById('password').value;
+            const confirmarSenha = document.getElementById('confirm-password').value;
+
+            if (senha !== confirmarSenha) {
+                event.preventDefault();
+                alert('As senhas não coincidem!');
+            }
+
+        })
     </script>    
 </body>
 </html>

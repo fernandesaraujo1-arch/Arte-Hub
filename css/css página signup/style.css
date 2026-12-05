@@ -84,7 +84,6 @@ body
 .eye-icon {
     width: 20px;
     height: 20px;
-    margin-left: 350px;
 }
 .input-hint {
     display: block;
@@ -136,4 +135,13 @@ body
     font-size: 15px;
     color: var(--cor-texto-principal);
     font-weight: 600;
+}
+.password-wrapper .form-input {
+    padding-right: 45px;
+}
+.labels {
+    display: inline-block;
+    margin-bottom: 10px;
+    font-size: 13px;
+    color: var(--cor-texto-secundario);
 }
