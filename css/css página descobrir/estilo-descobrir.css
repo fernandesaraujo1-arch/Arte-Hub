@@ -10,6 +10,15 @@ option {
     font-family: serif;
     color: var(--cor-texto-secundario);
 }
+p {
+    font-family: serif;
+}
+a {
+    font-family: serif;
+    font-size: 0.85;
+    color: var(--cor-destaque-secundario);
+    opacity: 0.85;
+}
 #filtros {
     color: var(--cor-texto-secundario);
     font-family: serif;
