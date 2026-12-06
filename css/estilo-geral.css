@@ -60,7 +60,7 @@
     outline: none;
     border-radius: 12px;
     padding: 4px 12px;
-    width: 45rem;
+    min-width: 45rem;
     font-size: 0.85rem;
     color: var(--cor-texto-principal);
     font-family: inherit;

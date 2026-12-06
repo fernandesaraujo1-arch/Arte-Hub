@@ -16,6 +16,26 @@ input, #comissão {
     font-family: serif;
     font-size: 20px;
 }
+.opção {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    color: var(--cor-texto-secundario);
+    font-family: serif;
+}
+.opção input {
+    appearance: none;
+    transform: scale(0.5);  
+    border-radius: 50%;
+    background-color: var(--cor-principal);
+    border: 5px solid var(--cor-traçejado);
+    outline: 1px solid transparent;
+    cursor: pointer;
+}
+.opção input:checked {
+    background-color: var(--cor-principal);
+    border: 7px solid var(--cor-detalhes);
+}
 #formulários {
     display: flex;
     flex-direction: column;
@@ -38,11 +58,4 @@ input, #comissão {
 }
 #upload:hover {
     cursor: pointer;
-}
-#opções {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    color: var(--cor-texto-secundario);
-    font-family: serif;
 }
