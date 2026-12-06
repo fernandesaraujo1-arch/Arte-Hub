@@ -1,0 +1,25 @@
+body {
+    font-family: serif;
+}
+h1 {
+    color: var(--cor-texto-principal);
+}
+h2 {
+    color: var(--cor-destaque-principal);
+}
+a {
+    color: inherit;
+}
+ul {
+    list-style-type: none;
+    color: var(--cor-texto-secundario);
+    text-decoration: underline;
+}
+.notificações {
+    margin-top: 20px;
+}
+.bloco-notificacao {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}

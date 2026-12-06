@@ -29,6 +29,11 @@ a {
     align-items: baseline;
     gap: 20px;
 }
+.pessoas-msg {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
 #mensagens {
     display: flex;
     flex-direction: column;
