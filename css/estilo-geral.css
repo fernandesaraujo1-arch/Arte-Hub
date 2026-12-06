@@ -142,3 +142,28 @@
         height: 210px;
     }
 }
+
+.item-criar{
+    position: relative;
+}
+
+#submenu{
+    display: none;
+    position: absolute;
+    left: 100%;
+    top: 0;
+    margin-left: 20px;
+    width: 220px;
+    padding: 10px 0;
+    background-color: var(--cor-destaque-principal);
+    z-index: 100;
+}
+#submenu.ativo{
+    display: block;
+}
+#submenu a{
+    display: block;
+    padding: 8px 15px;
+    color: var(--cor-texto-secundario);
+    text-decoration: none;
+}
