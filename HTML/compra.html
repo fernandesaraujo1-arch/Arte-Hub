@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="../css/css compra/estilo-compra.css">
 </head>
 <body>
-    <div class="container">
+    <div id="ver-obra">
         <div class="img-placeholder"></div>
         <div class="venda">
             <div id="info">
@@ -16,13 +16,13 @@
                 <h2>Nome da Obra</h2>
             </div>
             <p>Descrição da obra...</p>
-            <div class="botões">
+            <div id="botões1">
                 <button id="compra">Comprar</button>
-                <button id="volta">Voltar</button>
+                <button class="volta">Voltar</button>
             </div>
         </div>
     </div>
-    <div class="pagamento-produto">
+    <div id="pagamento-produto">
         <form action="/pagamento" method="post">
             <label for="endereço">Endereço de entrega</label><br>
             <input type="text" id="endereço" name="endereço">
@@ -37,8 +37,24 @@
             <select name="cupom" id="cupom">
                 <option value="nenhum">Você não tem nenhum cupom</option>
             </select>
-            <button id="pedido"><strong>Fazer pedido</strong></button>
+            <div id="botões2">
+            <button id="pedido">Fazer pedido</button>
+            <button class="volta" id="volta">Voltar</button>
+            </div>
         </form>
     </div>
+    <script>
+        const obra = document.getElementById("ver-obra");
+        const pag = document.getElementById("pagamento-produto");
+        document.getElementById("compra").addEventListener("click", function() {
+            const sai = obra.classList.add("sai");
+            const vez = pag.classList.add("vez");
+        });
+        document.getElementById("volta").addEventListener("click", function() {
+            event.preventDefault();
+            const sai = obra.classList.remove("sai");
+            const vez = pag.classList.remove("vez");
+        });
+    </script>
 </body>
 </html>
