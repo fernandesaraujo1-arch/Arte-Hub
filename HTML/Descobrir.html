@@ -19,7 +19,13 @@
                 <ul>
                     <li> <a href="index.html">Inicio</a></li>
                     <li> <a href="Descobrir.html">Descobrir</a> </li>
-                    <li> <a href="Criar-pub-des.html">Criar</a> </li>
+                    <li class="item-criar">
+                         <a href="#" id="btn-criar">Criar</a> 
+                        <ul id="submenu">
+                            <li><a href="Criar-pub-des.html">Publicar desenho</a></li>
+                            <li><a href="Criar-pub-prod.html">Publicar produto</a></li>
+                        </ul>
+                    </li>
                     <li> <a href="Notificacoes.html">Notificações</a> </li>
                     <li> <a href="Mensagens.html">Mensagens</a></li>
                 </ul>
@@ -94,7 +100,7 @@
             </div>
         </main>
     </div>
-    <script>
+    <script src="../javascript/java_pagina_pub_prod.js">
     const filtro = document.getElementById("filtros")
     const opção = document.getElementById("opção")
     filtro.addEventListener("click", function() {
