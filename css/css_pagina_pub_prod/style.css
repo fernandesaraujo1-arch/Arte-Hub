@@ -1,0 +1,113 @@
+main {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 20px;
+    background-color: var(--cor-principal);
+}
+
+main header {
+    width: 100%;
+    max-width: 860px;
+}
+
+.item-criar {
+    position: relative;
+}
+
+#submenu {
+    display: none;
+    position: absolute;
+    left: 100%;
+    top: 0;
+    margin-left: 20px;
+    width: 220px;
+    padding: 10px 0;
+    background-color: var(--cor-destaque-principal);
+    z-index: 100;
+}
+
+#submenu.ativo {
+    display: block;
+}
+
+#submenu a {
+    display: block;
+    padding: 8px 15px;
+    color: var(--cor-principal);
+    text-decoration: none;
+}
+
+.form_des_prod {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 8px;
+    box-sizing: border-box;
+}
+
+.form_des_prod h1 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: var(--cor-texto-principal);
+}
+
+.form_des_prod label {
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: 12px;
+    color: var(--cor-texto-principal);
+}
+
+.form_des_prod input,
+.form_des_prod textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 16px;
+    border: none;
+    border-radius: 12px;
+    background-color: var(--cor-secundario);
+    color: var(--cor-texto-principal);
+    font-size: 14px;
+    font-family: inherit;
+}
+
+.form_des_prod textarea {
+    min-height: 120px;
+}
+
+.form_des_prod input[type="file"] {
+    display: none;
+}
+
+.form_des_prod .area-upload {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 160px;
+    margin-top: 18px;
+    padding: 20px;
+    border: 1.5px var(--cor-traçejado);
+    border-radius: 12px;
+    background-color: var(--cor-secundario);
+    color: var(--cor-texto-secundario);
+    font-weight: normal;
+    text-align: center;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.form_des_prod button {
+    align-self: center;
+    margin-top: 24px;
+    padding: 12px 48px;
+    border: none;
+    border-radius: 30px;
+    background-color: var(--cor-destaque-principal);
+    color: var(--cor-principal);
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+}
