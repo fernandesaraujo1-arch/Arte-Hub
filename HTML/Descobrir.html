@@ -39,49 +39,68 @@
                 <div id="filtros">
                         Filtros
                 </div>
+                <div class="opção" id="opção">
+                    <label for="tags">Tags:</label>
+                    <select name="opt" id="opt">
+                        <option value="nenhum">nenhuma tag disponível</option>
+                    </select><br>
+                    <label for="escolha">Perfis</label>
+                    <input type="radio" name="escolha" id="escolha1"><br>
+                    <label for="escolha">Produtos</label>
+                    <input type="radio" name="escolha" id="escolha"><br>
+                    <label for="tema">Temas maduros</label>
+                    <input type="checkbox" name="s" id="s" class="input-filtro">
+                </div>
             </header>
             <div class="galeria-grid">
                 <div class="coluna-obras">
                     <article class="card-obra">
-                        <div class="img-placeholder"></div>
-                        <h3>Nome da Obra</h3>
-                        <p class="autor">Autor</p>
+                        <img class="img-placeholder" src="/Arte-Hub/imagens/perfil bob ross/Bob Ross obra 2.jpg" alt="">
+                        <h3>Winter Solitude</h3>
+                        <p class="autor" > <a href="/Arte-Hub/HTML/perfil-exemplo.html">Bob Ross</a></p>
                     </article>
                     <article class="card-obra">
-                        <div class="img-placeholder"></div>
-                        <h3>Nome da Obra</h3>
-                        <p class="autor">Autor</p>
-                    </article>
-                </div>
-                <div class="coluna-obras">
-                    <article class="card-obra">
-                        <div class="img-placeholder tall"></div>
-                        <h3>Nome da Obra</h3>
-                        <p class="autor">Autor</p>
+                        <img class="img-placeholder" src="/Arte-Hub/imagens/imagens decorativas/Noite Estrelada.jpg" alt="">
+                        <h3>Noite Estrelada</h3>
+                        <p class="autor">Van Gogh</p>
                     </article>
                 </div>
                 <div class="coluna-obras">
                     <article class="card-obra">
-                        <div class="img-placeholder"></div>
-                        <h3>Nome da Obra</h3>
-                        <p class="autor">Autor</p>
-                    </article>
-                    <article class="card-obra">
-                        <div class="img-placeholder"></div>
-                        <h3>Nome da Obra</h3>
-                        <p class="autor">Autor</p>
+                        <img class="img-placeholder tall" src="/Arte-Hub/imagens/imagens decorativas/garota-com-brinco-de-perolas.jpg" alt="">
+                        <h3>Moça Com Brinco de Pérola</h3>
+                        <p class="autor">Johannes Vermeer</p>
                     </article>
                 </div>
                 <div class="coluna-obras">
                     <article class="card-obra">
-                        <div class="img-placeholder tall"></div>
-                        <h3>Nome da Obra</h3>
-                        <p class="autor">Autor</p>
+                        <img class="img-placeholder" src="/Arte-Hub/imagens/imagens decorativas/A Criação de Adão.webp" alt="">
+                        <h3>A Criação de Adão</h3>
+                        <p class="autor">Michelangelo</p>
+                    </article>
+                    <article class="card-obra">
+                        <img class="img-placeholder" src="/Arte-Hub/imagens/imagens decorativas/Fauno à Luz do Luar.jpg" alt="">
+                        <h3>Fauno à Luz do Luar</h3>
+                        <p class="autor">Léon Spilliaert</p>
+                    </article>
+                </div>
+                <div class="coluna-obras">
+                    <article class="card-obra">
+                        <img class="img-placeholder tall" src="/Arte-Hub/imagens/imagens decorativas/abapuru.jpg" alt="">
+                        <h3>Abapuru</h3>
+                        <p class="autor">Tarsila do Amaral</p>
                     </article>
                 </div>
             </div>
         </main>
     </div>
+    <script>
+    const filtro = document.getElementById("filtros")
+    const opção = document.getElementById("opção")
+    filtro.addEventListener("click", function() {
+        opção.classList.toggle("abrir")
+    })
+    </script>
 </body>
 </html>
 
