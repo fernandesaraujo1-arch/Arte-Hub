@@ -3,7 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../css/estilo-inicio.css">
+    <link rel="stylesheet" href="../css/css_pagina_pub_des/style.css">
+    <link rel="stylesheet" href="../css/estilo-geral.css">
+    <link rel="stylesheet" href="../css/estilo-cores.css">
     <title>Publicar-Desenho</title>
 </head>
 <body>
@@ -16,7 +18,13 @@
                 <ul>
                     <li><a href="index.html">Inicio</a></li>
                     <li> <a href="Descobrir.html">Descobrir</a> </li>
-                    <li> <a href="Criar-pub-des.html">Criar</a> </li>
+                    <li class="item-criar">
+                         <a href="#" id="btn-criar">Criar</a> 
+                        <ul id="submenu">
+                            <li><a href="Criar-pub-des.html">Publicar desenho</a></li>
+                            <li><a href="Criar-pub-prod.html">Publicar produto</a></li>
+                        </ul>
+                    </li>
                     <li> <a href="Notificacoes.html">Notificações</a> </li>
                     <li> <a href="Mensagens.html">Mensagens</a></li>
                 </ul>
@@ -24,32 +32,25 @@
         </aside>
         <main>
             <header>
-                <form action="/sem destino" method="post">
+                <h1>Poste o Seu Desenho!</h1>
+                <form class="form_des_prod" action="/sem destino" method="post">
 
-	                <label for="titulo"> Título </label>
-	                <input type="text" id="titulo" name="titulo-do-produto"  placeholder="Digite seu título:"><br>
+	                <label for="titulo"> *Título </label>
+	                <input type="text" id="titulo" name="titulo-do-desenho"  placeholder="Digite seu título:" required>
 	
 	                <label for="legenda">Legenda</label>
-	                <input type="text" id="legenda" name="legenda-do-produto" placeholder="Digite uma descrição para seu produto">
+	                <textarea id="legenda" name="legenda-do-desenho" placeholder="Digite uma descrição para seu desenho:"></textarea>
 
 	                <label for="upload">Upload</label>
-	                <input type="file" id="upload" name="upload-do-produto">
-
-	                <label for="categorias">Categorias</label>
-	                <input type="text" id="categorias" name="categorias-do-produto" placeholder="Digite a categoria do produto.">
-
-	                <label for="preco">Preço</label>
-	                <input type="number" id="preco" name="preco-do-produto"placeholder="Digite o preço do produto.">
-
-	                <label for="info">Informações</label>
-	                <input type="text" id="info" name="info-do-produto"placeholder="Digite informações do produto.">
+	                <input type="file" id="upload" name="upload-do-desenho">
 
 	                <label for="tags">Tags</label>
-	                <input type="text" id="tags" name="tags-do-produto">
+	                <input type="text" id="tags" name="tags-do-desenho">
 
 	                <button type="submit">Postar</button>
                 </form>
             </header>        
-        </main>        
+        </main>
+    <script src="../javascript/java_pagina_pub_prod.js"></script>
 </body>
 </html>
