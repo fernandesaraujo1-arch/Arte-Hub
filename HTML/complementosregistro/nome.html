@@ -27,7 +27,8 @@
         const form = document.getElementById('name-form');
 
         form.addEventListener('submit', function(event) {
-            window.location.href = "/paisidioma.html";
+            event.preventDefault();
+            window.location.href = "paisidioma.html";
             });
     </script>
 </body>
