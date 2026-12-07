@@ -3,28 +3,73 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../css/estilo-inicio.css">
+    <link rel="stylesheet" href="../css/estilo-geral.css">
+    <link rel="stylesheet" href="../css/estilo-cores.css">
+    <link rel="stylesheet" href="../css/css página mensagens/style.css">
     <title>Mensagens</title>
 </head>
 <body>
-   <aside class="painel-mensagens" id="painel-mensagens">
-        <div class="cabecalho-mensagens">
-            <h2>Notificações</h2>
-            <button id="btn-fechar-mensagens" class="btn-fechar">&times;</button>
-        </div>
-
-        <div class="bloco-mensagens">
-            <div>
-            <h3>Artistas</h3>
-            <ol>
-                <a href=""><li>Bob Ross</li></a>
-            </ol>
+    <div class="container-geral">
+        <aside class="sidebar">
+            <div class="logo">
+                logo
             </div>
-            <div>
-                <h3>Clientes</h3>
-                <p>Você não tem nenhum cliente ainda!</p>
+            <nav aria-current="page" class="menu-navegaçao">
+                <div class="row">
+                    <ul>
+                        <li> <a href="index.html">Inicio</a></li>
+                        <li> <a href="Descobrir.html">Descobrir</a> </li>
+                        <li class="item-criar">
+                            <a href="#" id="btn-criar">Criar</a> 
+                            <ul id="submenu">
+                                <li><a href="Criar-pub-des.html">Publicar desenho</a></li>
+                                <li><a href="Criar-pub-prod.html">Publicar produto</a></li>
+                            </ul>
+                        </li>
+                        <li> <a href="Notificacoes.html">Notificações</a> </li>
+                        <li> <a href="Mensagens.html">Mensagens</a></li>
+                    </ul>
+                    <hr class="hr">
+                </div>
+            </nav>
+        </aside>
+    <main class="conteudo-principal">
+        <header class="header-topo-descobrir">
+                <nav class="topo">  
+                    <div class="caixa-pesquisa">
+                        <form action="/buscar" method="get">
+                            <input type="search" placeholder="Pesquisar..." class="input-pesquisa" required>
+                        </form>
+                    </div>
+                </nav>
+        </header>
+        <div id="mensagens">
+            <div class="cabecalho-mensagens">
+                <h1>Mensagens</h1>
+            </div>
+            <hr>
+            <div class="pessoas-msg">
+                <h2>Artistas</h2>
+                <ol>
+                    <li class="opções" id="id-bob">Bob Ross</li></a>
+                </ol>
+                <h2>Clientes</h2>
+                <p class="opções">Você não tem nenhum cliente ainda!</p>
             </div>
         </div>
-    </aside>
+        <div id="chat">
+            <div class="cabecalho-mensagens">
+                <h1 id="btn-voltar"><</h1>
+                <h1><a href="../HTML/perfil-exemplo.html">Bob Ross</a></h1>
+            </div>
+            <hr>
+            <div class="chat-parte-baixa">
+                <button id="add">+</button>
+                <input type="text" name="bolha" id="bolha" placeholder="Digite uma mensagem...">
+            </div>
+        </div>
+        </main>
+    </div>
+    <script src="../javascript/java_mensagens.js"></script>
 </body>
 </html>

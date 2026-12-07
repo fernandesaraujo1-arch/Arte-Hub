@@ -1,0 +1,79 @@
+body {
+    font-family: serif;
+    overflow: hidden;
+}
+ol {
+    list-style-type: none;
+}
+h1 {
+    color: var(--cor-texto-principal);
+}
+h2 {
+    color: var(--cor-destaque-principal);
+}
+a {
+    color: inherit; 
+}
+.chat-parte-baixa {
+    display: flex;
+    margin-top: auto;
+    width: 100%;
+}
+.opções {
+    color: var(--cor-destaque-secundario);
+    text-decoration: underline;
+}
+.cabecalho-mensagens {
+    margin-top: 20px;
+    display: flex;
+    align-items: baseline;
+    gap: 20px;
+}
+.pessoas-msg {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#mensagens {
+    display: flex;
+    flex-direction: column;
+}
+#mensagens.fechar {
+    display: none;
+}
+#chat {
+    display: none;
+    flex-direction: column;
+    min-height: 85vh;
+}
+#chat.abrir {
+    display: flex;
+}
+#btn-voltar:hover {
+    cursor: pointer;
+}
+#add {
+    width: 4rem;
+    border: none;
+    background-color: var(--cor-destaque-principal);
+    border-radius: 10px;
+    color: var(--cor-detalhes);
+    font-size: larger;
+}
+#add:hover {
+    cursor: pointer;
+}
+#bolha {
+    background-color: var(--cor-secundario);
+    border: none;
+    border-radius: 50px;
+    height: 3rem;
+    width: 68rem;
+    text-indent: 20px;
+}
+#bolha:focus {
+    outline: none;
+}
+#id-bob:hover {
+    cursor: pointer;
+}
